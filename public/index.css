@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+    margin: 0px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image: url('background.jpg');
+} 
+#main-container{
+    width: 100%;
+    height: 100%;
+}
+#chau-container{
+    width: 100%;
+    height: 100%;
+}
+#skills-box{
+    width: 100%;
+    height: 100%; 
+}
+#work-container
+{
+    width: 100%;
+    height: 100%;
+}
+
+.language-logo {
+    width: 3rem;
+    font-size: 3rem;
+    color:white;
+}
+.language-logo-lg {
+    width: 4.5rem;
+    font-size: 4.5rem;
+    color:white;
+}
+.space-out {
+    margin-bottom: 1.5rem;
+}
+@media only screen and (max-device-width: 480px){
+    html{
+        font-size: 32px;
+    }
+    .language-logo {
+        width: 3rem;
+        font-size: 3rem;
+        color:white;
+    }
+    
+}
